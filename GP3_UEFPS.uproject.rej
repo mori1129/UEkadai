@@ -1,0 +1,17 @@
+diff a/GP3_UEFPS.uproject b/GP3_UEFPS.uproject	(rejected hunks)
+@@ -25,6 +25,14 @@
+ 		{
+ 			"Name": "OnlineSubsystemSteam",
+ 			"Enabled": true
++		},
++		{
++			"Name": "OnlineSubsystemEOS",
++			"Enabled": true
++		},
++		{
++			"Name": "EOSShared",
++			"Enabled": true
+ 		}
+ 	]
+ }
+\ No newline at end of file

@@ -1,0 +1,13 @@
+diff a/Source/GP3_UEFPS/GP3_UEFPSGameMode.h b/Source/GP3_UEFPS/GP3_UEFPSGameMode.h	(rejected hunks)
+@@ -13,6 +13,11 @@ class AGP3_UEFPSGameMode : public AGameModeBase
+ 
+ public:
+ 	AGP3_UEFPSGameMode();
++
++	virtual void PostLogin(APlayerController* NewPlayer) override;
++
++protected:
++	int nextTeamId = 0;
+ };
+ 
+ 
