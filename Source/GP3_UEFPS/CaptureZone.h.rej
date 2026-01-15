@@ -1,0 +1,11 @@
+diff a/Source/GP3_UEFPS/CaptureZone.h b/Source/GP3_UEFPS/CaptureZone.h	(rejected hunks)
+@@ -41,4 +41,9 @@ protected:
+     void ZoneUpdate();
+ 
+     FTimerHandle TickHandle;
++
++    int DominatingTeamId = -1;
++    int DominateCount = 0;
++
++    static constexpr int DominateCountMax = 15;
+ };
